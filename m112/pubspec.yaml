@@ -1,0 +1,56 @@
+name: m112
+description: "File upload/download app with progress tracking."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State & DI
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+  get_it: ^8.0.3
+
+  # HTTP & Networking
+  dio: ^5.7.0
+
+  # Models
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+
+  # File operations
+  image_picker: ^1.1.2
+  image: ^4.3.0
+  flutter_image_compress: ^2.3.0
+  path_provider: ^2.1.5
+  path: ^1.9.0
+
+  # Sharing
+  share_plus: ^10.1.2
+
+  # Storage & Permissions
+  permission_handler: ^11.3.1
+
+  # Utils
+  uuid: ^4.5.1
+  intl: ^0.20.2
+
+  # Notifications
+  flutter_local_notifications: ^18.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.14
+  freezed: ^2.5.7
+  json_serializable: ^6.9.2
+  riverpod_generator: ^2.6.3
+
+flutter:
+  uses-material-design: true
